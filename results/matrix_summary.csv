@@ -1,0 +1,5 @@
+matrix,n,nnz,fill_level,odd,exact_iters,jacobi_best_s,jacobi_best_iters,jacobi_ok,block_best_s,block_best_iters,block_ok,jacobi_ratio,block_ratio
+bcsstk08,1074,12960,0,0.3772,72,3,72,True,3,72,True,1.0,1.0
+poisson2d,1024,4992,0,0.2422,4,3,4,True,3,4,True,1.0,1.0
+tridiag,500,1498,0,0.499,107,5,105,True,1,107,True,0.981,1.0
+bcsstk24,3562,159910,0,1.0085,3371,1,7452,True,1,4479,True,2.211,1.329
